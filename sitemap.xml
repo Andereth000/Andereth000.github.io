@@ -2,28 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://andereth000.github.io/</loc>
     <lastmod>2025-10-29T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tpp/</loc>
+    <loc>https://andereth000.github.io/tpp/</loc>
     <lastmod>2025-10-29T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/credenza-engine/</loc>
+    <loc>https://andereth000.github.io/credenza-engine/</loc>
     <lastmod>2025-10-17T01:52:34+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/credenza/</loc>
+    <loc>https://andereth000.github.io/credenza/</loc>
     <lastmod>2025-10-17T01:52:34+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/wss/</loc>
+    <loc>https://andereth000.github.io/wss/</loc>
     <lastmod>2025-10-16T15:23:24+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/jar/</loc>
+    <loc>https://andereth000.github.io/jar/</loc>
     <lastmod>2025-10-16T15:15:12+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/about/</loc>
+    <loc>https://andereth000.github.io/about/</loc>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://andereth000.github.io/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://andereth000.github.io/tags/</loc>
   </url>
 </urlset>
