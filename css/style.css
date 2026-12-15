@@ -548,6 +548,9 @@ a:hover {
 
 }
 }
+/* The line above ends with a stray brace that makes browsers skip the next rule; this empty rule absorbs it. */
+.css-guard {}
+
 .page-block--particles {
   background-image: url(/images/particles_cover.jpg);
   background-position: 50% 50%;
@@ -556,16 +559,12 @@ a:hover {
 }
 
 .page-block--particles .block-title {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
   text-align: center;
-  pointer-events: none;
-  z-index: 2;
-  font-family: 'NimbusMono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: clamp(1.5rem, 5vw, 3rem);
+  pointer-events: none; z-index: 2;
+  font-family: 'Inter', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 24px;
   letter-spacing: .08em;
   color: white;
   opacity: 0;
@@ -574,10 +573,8 @@ a:hover {
 }
 
 .page-block--splitshell {
-  background-image: url(/images/splitshell_cover.jpg);
-  background-position: 50% 50%;
-  background-size: cover;
   min-height: 68vh;
+  background-color: #000000;
 }
 
 .page-block--splitshell .block-title {
@@ -586,14 +583,12 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  text-align: center;
   pointer-events: none;
   z-index: 2;
-  font-family: 'NimbusMono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: clamp(1.5rem, 5vw, 3rem);
-  letter-spacing: .08em;
-  color: white;
   opacity: 0;
-  transform: none;
-  background-color: #0f0f1081;
+}
+
+.page-block--splitshell .block-title img {
+  width: min(60vw, 420px);
+  height: auto;
 }
