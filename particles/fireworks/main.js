@@ -66,6 +66,13 @@ function main()
     value: Camera.position.z,
   });
   
+  // SKY SWITCH
+  const settings = {sky: 'pitch_black'};
+  pane.addBinding(settings, 'sky', {
+    label: 'Sky',
+    options: {'Pitch black': 'pitch_black', Day: 'day', Twilight: 'twilight', Dusk: 'dusk'},
+  });
+
   // WIPE ACCUMULATED TRAILS
   pane.addButton({title: 'Clear screen'}).on('click', () => clear());
 
@@ -76,7 +83,7 @@ function main()
     //Camera.position.x = Math.cos(angle) * 100;
 
     //clear(); // DISABLE FOR MAGICAL FIREWORKS, ENABLE FOR LG OLED FIREWORKS 
-    clearAccumulate(SKIES.pitch_black, .08); // CONTAINED MAGIC
+    clearAccumulate(SKIES[settings.sky], .08); // CONTAINED MAGIC
       
     updateParticle(particles, deltaTime);
     drawParticle(particles);
