@@ -60,17 +60,19 @@
 <p><a href="https://github.com/Andereth000/canvas-particles" target="_blank" class="btn btn-repo">View on GitHub</a></p>
 <p>A 3D particle simulator written by hand in vanilla JavaScript on the 2D canvas, with no graphics library. It started as an attempt to recreate the fireworks screensaver on an LG OLED TV.</p>
 <p>I wrote the camera myself: perspective projection to draw the particles, and the reverse to turn a tap on the screen into a position in 3D space. Fireworks spread evenly over a sphere and fall with gravity, drag and burn-out. It also runs a Lorenz attractor.</p>
+<p>The control panel is built with Tweakpane: sliders for the camera position and a button to clear the screen.</p>
 <h2>The ghosting effect</h2>
 <p>The trails were an accident. Instead of clearing the canvas every frame, the program paints black over it at 8% opacity. Each frame fades out over the next several instead of vanishing, and that leftover light is what gives the attractor its glowing path and the fireworks their streaks.</p>
+<p>The fade never reaches pure black, so faint trails build up on screen the longer it runs. The Clear screen button in each demo wipes them.</p>
 <pre style="background:#111214;border:1px solid #1b1c1f;border-radius:8px;padding:14px 16px;overflow-x:auto;max-width:1100px;box-sizing:border-box;"><code>//clear();                               // hard clear: no trails
 clearAccumulate(SKIES.pitch_black, .08); // fade the last frame instead</code></pre>
 <h2>Lorenz attractor</h2>
-<p style="color:#8a8a8d;">Live: click or tap inside the frame to start it. The sliders move the camera.</p>
+<p style="color:#8a8a8d;">Live: click or tap inside the frame to start it. The sliders move the camera, and Clear screen wipes the trails.</p>
 <p><iframe src="/particles/demo/" title="Canvas Particles: Lorenz attractor" loading="lazy" style="width:100%;max-width:1100px;height:70vh;min-height:420px;border:1px solid #1b1c1f;border-radius:8px;background:#000;"></iframe></p>
 <h2>Fireworks</h2>
-<p style="color:#8a8a8d;">Live: click or tap anywhere in the frame to launch one.</p>
+<p style="color:#8a8a8d;">Live: click or tap anywhere in the frame to launch one. Clear screen wipes the trails.</p>
 <p><iframe src="/particles/fireworks/" title="Canvas Particles: fireworks" loading="lazy" style="width:100%;max-width:1100px;height:70vh;min-height:420px;border:1px solid #1b1c1f;border-radius:8px;background:#000;"></iframe></p>
-<p class="project-tech">JavaScript &middot; HTML5 Canvas 2D</p>
+<p class="project-tech">JavaScript &middot; HTML5 Canvas 2D &middot; Tweakpane</p>
 <div class="footer-spacer" style="height:96px;"></div>
 <style>
 

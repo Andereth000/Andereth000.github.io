@@ -66,6 +66,9 @@ function main()
     value: Camera.position.z,
   });
   
+  // WIPE ACCUMULATED TRAILS
+  pane.addButton({title: 'Clear screen'}).on('click', () => clear());
+
   startLoop(function(fps, frameTime, deltaTime)
   {
     // Camera ROTATE
