@@ -547,3 +547,53 @@ a:hover {
     }
 
 }
+}
+.page-block--particles {
+  background-image: url(/images/particles_cover.jpg);
+  background-position: 50% 50%;
+  background-size: cover;
+  min-height: 68vh;
+}
+
+.page-block--particles .block-title {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+  z-index: 2;
+  font-family: 'NimbusMono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: clamp(1.5rem, 5vw, 3rem);
+  letter-spacing: .08em;
+  color: white;
+  opacity: 0;
+  transform: none;
+  background-color: #0f0f1081;
+}
+
+.page-block--splitshell {
+  background-image: url(/images/splitshell_cover.jpg);
+  background-position: 50% 50%;
+  background-size: cover;
+  min-height: 68vh;
+}
+
+.page-block--splitshell .block-title {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+  z-index: 2;
+  font-family: 'NimbusMono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: clamp(1.5rem, 5vw, 3rem);
+  letter-spacing: .08em;
+  color: white;
+  opacity: 0;
+  transform: none;
+  background-color: #0f0f1081;
+}
