@@ -383,7 +383,7 @@ a:hover {
 @media (max-width: 520px) {
   .page-block--counterline .block-title {
     inset: 0;
-    padding: 0 76px 0 24px;
+    padding: 0 76px;
     box-sizing: border-box;
   }
 
